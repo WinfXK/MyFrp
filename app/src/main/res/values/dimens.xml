@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="mainActivityIconSize">50dp</dimen>
+    <dimen name="mainActivityHintTextSize">11sp</dimen>
+    <dimen name="mainTitleHeight">50dp</dimen>
+    <dimen name="itemHeight">55dp</dimen>
+    <dimen name="makeItemTextSize">15sp</dimen>
+    <dimen name="makeItemButtonWidth">150dp</dimen>
+    <dimen name="nameTextSize">18sp</dimen>
+    <dimen name="mainItemHeight">60dp</dimen>
+    <dimen name="makeItemHeight">80dp</dimen>
+</resources>

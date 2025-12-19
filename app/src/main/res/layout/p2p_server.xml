@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent">
+
+    <RelativeLayout
+            android:background="@drawable/main_title_backg"
+            android:id="@+id/line1"
+            android:layout_width="match_parent"
+            android:layout_height="@dimen/mainTitleHeight">
+
+        <cn.winfxk.android.mylibrary.view.ImageView
+                android:layout_width="@dimen/mainTitleHeight"
+                android:layout_height="@dimen/mainTitleHeight"
+                android:src="@drawable/winfxklia_next"
+                android:rotation="180"
+                android:padding="15dp"
+                android:contentDescription="@string/winfxklia_back"
+                android:id="@+id/back" />
+
+        <cn.winfxk.android.mylibrary.view.ImageView
+                android:layout_width="@dimen/mainTitleHeight"
+                android:layout_height="@dimen/mainTitleHeight"
+                android:src="@drawable/ic_launch"
+                android:layout_alignParentEnd="true"
+                android:contentDescription="@string/app_name"
+                android:padding="3dp"
+                android:id="@+id/icon" />
+
+        <TextView
+                android:textSize="18sp"
+                android:textColor="@color/titleTextColor"
+                android:textStyle="bold"
+                android:gravity="center"
+                android:text="@string/P2PServer"
+                android:id="@+id/title"
+                android:layout_width="match_parent"
+                android:layout_height="match_parent" />
+    </RelativeLayout>
+
+    <LinearLayout
+            android:id="@+id/line3"
+            android:padding="10dp"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:orientation="vertical"
+            android:layout_above="@id/line2"
+            android:layout_below="@id/line1">
+
+        <com.google.android.material.textfield.TextInputLayout style="@style/Theme.MyFrp.TextInputLayout.MakeItem">
+
+            <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/serviceIP"
+                    android:hint="@string/serviceIP"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="text" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout style="@style/Theme.MyFrp.TextInputLayout.MakeItem">
+
+            <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/servicePort"
+                    android:hint="@string/servicePort"
+                    android:text="@string/defaultPort"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="text" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout style="@style/Theme.MyFrp.TextInputLayout.MakeItem">
+
+
+            <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/serviceToken"
+                    android:hint="@string/serviceToken"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="number" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout style="@style/Theme.MyFrp.TextInputLayout.MakeItem">
+
+
+            <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/secretkey"
+                    android:hint="@string/P2Psecretkey"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="text" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+
+        <com.google.android.material.textfield.TextInputLayout style="@style/Theme.MyFrp.TextInputLayout.MakeItem">
+
+            <com.google.android.material.textfield.TextInputEditText
+                    android:id="@+id/secretName"
+                    android:hint="@string/P2PsecretName"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:inputType="text" />
+
+        </com.google.android.material.textfield.TextInputLayout>
+    </LinearLayout>
+
+    <LinearLayout
+            android:layout_marginBottom="20dp"
+            android:gravity="center_horizontal"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_alignParentBottom="true"
+            android:id="@+id/line2">
+
+        <com.google.android.material.button.MaterialButton
+                android:id="@+id/button1"
+                android:layout_width="@dimen/makeItemButtonWidth"
+                android:layout_height="@dimen/itemHeight"
+                android:text="@string/save" />
+    </LinearLayout>
+</RelativeLayout>

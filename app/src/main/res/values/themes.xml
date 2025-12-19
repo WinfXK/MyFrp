@@ -1,0 +1,18 @@
+<resources>
+
+    <style name="Theme.MyFrp" parent="Theme.Winfxklia.BaseActivity">
+        <item name="android:statusBarColor">@android:color/black</item>
+        <item name="android:windowLightStatusBar">false</item>
+    </style>
+
+    <style name="Theme.MyFrp.TextInputLayout.MakeItem" parent="Widget.MaterialComponents.TextInputLayout.OutlinedBox">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">@dimen/makeItemHeight</item>
+        <item name="endIconMode">clear_text</item>
+        <item name="boxCornerRadiusTopStart">8dp</item>
+        <item name="boxCornerRadiusTopEnd">8dp</item>
+        <item name="boxCornerRadiusBottomStart">8dp</item>
+        <item name="boxCornerRadiusBottomEnd">8dp</item>
+        <item name="startIconTint">@null</item>
+    </style>
+</resources>

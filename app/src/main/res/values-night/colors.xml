@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="titleTextColor">#fff</color>
+    <color name="hintTextColor">#fff</color>
+    <color name="mainItemTextColor">#fff</color>
+    <color name="mainItemTextHintColor">#ccc</color>
+    <color name="textColor">#fff</color>
+</resources>

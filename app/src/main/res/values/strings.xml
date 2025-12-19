@@ -1,0 +1,22 @@
+<resources>
+    <string name="app_name">MyFrp</string>
+    <string name="myfrp">我的规则</string>
+    <string name="basemake">创建基础规则</string>
+    <string name="save">保存</string>
+    <string name="makeItemInputConfigHint">请输入配置内容</string>
+    <string name="motto">我的网络我做主</string>
+    <string name="P2PClient">创建P2P客户端</string>
+    <string name="P2Psecretkey">P2P服务器secretKey</string>
+    <string name="P2PsecretName">P2P服务器secretName</string>
+    <string name="serviceIP">中央服务器IP</string>
+    <string name="serviceToken">中央服务器Token</string>
+    <string name="localIP">监听的本地地址</string>
+    <string name="defaultIP">0.0.0.0</string>
+    <string name="defaultPort">7000</string>
+    <string name="servicePort">中央服务器端口</string>
+    <string name="localPort">监听的本地端口</string>
+    <string name="P2PServer">创建P2P服务器</string>
+    <string name="makeHost">创建内网穿透</string>
+    <string name="remotePort">映射的公网端口</string>
+    <string name="localhost">127.0.0.1</string>
+</resources>
