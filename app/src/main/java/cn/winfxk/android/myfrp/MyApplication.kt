@@ -32,7 +32,7 @@ class MyApplication : Application() {
         val cfile = File(filesDir, "config")
         frpConfigDir = File(cfile, "main").mks()
         frpIniDir = File(cfile, "inis").mks()
-        system = Config(File(cfile, "System.json"))
+        system = Config(File(cfile, "System.txt"), Config.Number)
     }
 
     companion object {

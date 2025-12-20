@@ -24,15 +24,19 @@ import android.text.InputType
 import android.util.Log
 import android.view.View
 import android.view.animation.OvershootInterpolator
+import androidx.activity.OnBackPressedCallback
 import androidx.activity.result.contract.ActivityResultContracts
 import androidx.recyclerview.widget.LinearLayoutManager
 import cn.winfxk.android.myfrp.BaseActivity
+import cn.winfxk.android.myfrp.BatteryUtils
 import cn.winfxk.android.myfrp.MyApplication
 import cn.winfxk.android.myfrp.MyService
 import cn.winfxk.android.myfrp.R
 import cn.winfxk.android.myfrp.config.RunStatus
 import cn.winfxk.android.myfrp.databinding.MainBinding
 import cn.winfxk.android.mylibrary.tip.Toast
+import cn.winfxk.android.mylibrary.tip.dialog.MyBuilder
+import cn.winfxk.android.mylibrary.tip.dialog.Type
 import cn.winfxk.android.mylibrary.tip.dialog.input.InputBuilder
 import cn.winfxk.android.mylibrary.tip.dialog.list.ListBuilder
 import cn.winfxk.android.mylibrary.view.menu.ModernMenuItem
@@ -92,6 +96,17 @@ class Main : BaseActivity(), ServiceConnection {
         bindService(intent, this, BIND_AUTO_CREATE)
         view.recyclerView.adapter = adapter;
         view.recyclerView.layoutManager = LinearLayoutManager(this)
+        onBackPressedDispatcher.addCallback(this, object : OnBackPressedCallback(true) {
+            override fun handleOnBackPressed() {
+                val builder = MyBuilder(this@Main);
+                builder.type = Type.Warning
+                builder.message = "确定要退出了吗？"
+                builder.addButton("确定") { finish() }
+                builder.addButton("取消")
+                builder.show()
+            }
+        })
+        BatteryUtils.requestIgnoreBatteryOptimizations(this)
     }
 
 
